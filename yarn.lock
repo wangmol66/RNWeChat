@@ -2486,7 +2486,7 @@ react-native-tab-view@^0.0.65:
 
 react-native@0.44.2:
   version "0.44.2"
-  resolved "http://registry.npm.taobao.org/react-native/download/react-native-0.44.2.tgz#c8dfb747b88e6276a991980c57c50b860a98cf0e"
+  resolved "https://registry.yarnpkg.com/react-native/-/react-native-0.44.2.tgz#c8dfb747b88e6276a991980c57c50b860a98cf0e"
   dependencies:
     absolute-path "^0.0.0"
     art "^0.10.0"
